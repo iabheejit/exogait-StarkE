@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+effort_calibration.json
+calibration.json
+*.log
+3_models/
+1_data/
